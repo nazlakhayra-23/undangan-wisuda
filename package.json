@@ -1,0 +1,13 @@
+{
+  "name": "undangan-wisuda",
+  "version": "1.0.0",
+  "description": "Static graduation invitation website",
+  "scripts": {
+    "start": "npx serve . -l 5000",
+    "build": "echo \"No build step required for this static site\"",
+    "deploy": "npx gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^5.0.0"
+  }
+}
